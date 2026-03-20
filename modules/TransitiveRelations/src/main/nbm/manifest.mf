@@ -1,5 +1,5 @@
 Manifest-Version: 1.0
 OpenIDE-Module-Name: Transitive Relations
-OpenIDE-Module-Short-Description: Calculate transitive reduction and closure
-OpenIDE-Module-Long-Description: Calculate transitive reduction and closure. Either removes redundant nodes (assuming a transitive relation) or adds them in.
+OpenIDE-Module-Short-Description: Calculates transitive reduction and closure
+OpenIDE-Module-Long-Description: Calculates transitive reduction and closure. Either removes redundant nodes (assuming a transitive relation) or adds them in.
 OpenIDE-Module-Display-Category: Data Laboratory

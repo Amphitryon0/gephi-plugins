@@ -16,6 +16,16 @@
 
     <dependencies>
         <!-- Insert dependencies here -->
+        <dependency>
+            <groupId>org.gephi</groupId>
+            <artifactId>datalab-api</artifactId>
+            <type>jar</type>
+        </dependency>
+        <dependency>
+            <groupId>org.gephi</groupId>
+            <artifactId>datalab-plugin</artifactId>
+            <type>jar</type>
+        </dependency>
     </dependencies>
 
     <build>
