@@ -21,7 +21,6 @@ import org.openide.util.lookup.ServiceProvider;
 public class TransitiveClosure implements PluginGeneralActionsManipulator {
 
     public void writeProgress(String step) {
-        System.console().printf(step);
         System.out.println(step);
         System.err.println(step);
         Path path = FileSystems.getDefault().getPath("logs", "plugins.log");
